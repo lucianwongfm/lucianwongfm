@@ -6,15 +6,15 @@ I’m a **quant trader** and an **AI enthusiast**. I build tools for everyday ta
 
 ## <img src="./assets/build.svg" width="24" height="24" alt=""> Featured · 开源项目
 
-**[HoldToTask for Skydive](https://github.com/LucianWong711/HoldToTask-for-Skydive)**　`Swift` `macOS`
+**[HoldToTask for Skydive](https://github.com/lucianwongfm/HoldToTask-for-Skydive)**　`Swift` `macOS`
 
 I gave Skydive on my Mac a Xiaomi remote. Hold to talk, then let go. When HoldToTask detects a completion message, your Mac plays two rising notes.
 
 我给 Mac 上的 Skydive 配了一只小米遥控器。站在房间另一头，按住说话，松手后它接着干活。识别到任务完成的回复时，Mac 会响起两声上扬的提示音。
 
-[![Hold to talk, release to let Skydive work, hear a chime when a completion reply is detected. 按住说话，松手后继续执行，识别到完成回复时响起提示音。](./assets/hold-to-task.svg)](https://github.com/LucianWong711/HoldToTask-for-Skydive)
+[![Hold to talk, release to let Skydive work, hear a chime when a completion reply is detected. 按住说话，松手后继续执行，识别到完成回复时响起提示音。](./assets/hold-to-task.svg)](https://github.com/lucianwongfm/HoldToTask-for-Skydive)
 
-[English guide](https://github.com/LucianWong711/HoldToTask-for-Skydive/blob/main/README.en.md) · [中文指南](https://github.com/LucianWong711/HoldToTask-for-Skydive/blob/main/README.md) · [Issues · 反馈](https://github.com/LucianWong711/HoldToTask-for-Skydive/issues)
+[English guide](https://github.com/lucianwongfm/HoldToTask-for-Skydive/blob/main/README.en.md) · [中文指南](https://github.com/lucianwongfm/HoldToTask-for-Skydive/blob/main/README.md) · [Issues · 反馈](https://github.com/lucianwongfm/HoldToTask-for-Skydive/issues)
 
 ## <img src="./assets/explore.svg" width="24" height="24" alt=""> Exploring · 正在探索
 
