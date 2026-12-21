@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="190" viewBox="0 0 960 190" fill="none">
+<title>HoldToTask for Skydive</title>
+<desc>Push to talk with a Xiaomi remote, release to keep Skydive working, and get a two-note chime when a completion reply is recognized.</desc>
+<style>.compact{display:none}@media(max-width:560px){.wide{display:none}.compact{display:inline}.drawing{transform:translateY(-1px) scale(1,.97)}}</style>
+<defs>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="0.96" fill="#cb9345" opacity=".23"/></pattern>
+ <linearGradient id="gold" x2=".5" y2="1"><stop stop-color="#ffdfa0"/><stop offset=".44" stop-color="#d29337"/><stop offset="1" stop-color="#edb957"/></linearGradient>
+ <linearGradient id="black" x1="0" x2="1" y2=".3"><stop stop-color="#43311a"/><stop offset=".18" stop-color="#221d17"/><stop offset="1" stop-color="#100e0a"/></linearGradient>
+ <radialGradient id="shine"><stop stop-color="#b97612" stop-opacity=".22"/><stop offset="1" stop-color="#d6820c" stop-opacity="0"/></radialGradient>
+ <g id="halo"><circle cy="76" r="106" fill="url(#shine)"/><circle cy="76" r="62" stroke="#ba8332" stroke-opacity=".17"/><circle cy="76" r="54" stroke="#d79f45" stroke-opacity=".26" stroke-dasharray="1 4"/></g>
+</defs>
+<rect width="960" height="190" rx="12" fill="#0b0a09"/>
+<rect width="960" height="190" rx="12" fill="url(#dots)"/>
+<rect x=".65" y=".65" width="958.7" height="188.7" rx="11.35" stroke="#6d512b" stroke-opacity=".57"/>
+<g class="drawing"><use xlink:href="#halo" x="155"/><use xlink:href="#halo" x="480"/><use xlink:href="#halo" x="805"/>
+<path d="M233 76H386" stroke="#745629" stroke-dasharray="3 6"/><path d="m379 71 7 5-7 5" stroke="#d49a40" stroke-width="2"/>
+<path d="M268.9 74.5v3" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M274.7 73.5v5" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M280.5 72v8" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M286.3 69v14" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M292.1 73v6" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M297.9 71v10" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M303.7 63v26" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M309.5 56v40" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M315.3 65v22" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M321.1 70.5v11" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M326.9 68v16" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M332.7 71.5v9" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M338.5 69v14" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M344.3 73.5v5" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M350.1 74.5v3" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M574 76H727" stroke="#745629" stroke-dasharray="3 6"/><path d="m720 71 7 5-7 5" stroke="#d49a40" stroke-width="2"/>
+<path d="M609.9 74.5v3" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M615.7 73.5v5" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M621.5 67.5v17" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M627.3 61.5v29" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M633.1 70v12" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M638.9 73v6" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M644.7 74.5v3" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M650.5 74.5v3" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M656.3 73v6" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M662.1 68v16" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M667.9 55v42" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M673.7 59.5v33" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M679.5 69.5v13" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M685.3 73v6" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M691.1 74.5v3" stroke="#efb44e" stroke-width="3.4" stroke-linecap="round"/>
+<g transform="translate(155,76) rotate(24)">
+ <rect x="-19" y="-52" width="38" height="108" rx="16" fill="#070808" stroke="#996b31" stroke-width="1.4"/>
+ <rect x="-18" y="-55" width="36" height="108" rx="16" fill="url(#black)" stroke="url(#gold)" stroke-width="2.3"/>
+ <circle cy="-38" r="10.3" fill="#ffbf45" fill-opacity=".11"/>
+ <circle cy="-38" r="7.9" fill="#ffc760"/>
+ <g stroke="#251408" stroke-width="1.1" stroke-linecap="round"><rect x="-1.3" y="-42.4" width="2.6" height="5.2" rx="1.3" fill="#251408"/><path d="M-3.5-38.8a3.5 3.5 0 0 0 7 0M0-35v2"/></g>
+ <circle cy="-11.5" r="12.5" stroke="#efba63" stroke-width="1.6" fill="#1a1610"/><circle cy="-11.5" r="6.4" stroke="#a67939" stroke-width="1.4"/>
+ <g fill="#eac381"><circle cx="-9" cy="10" r="2.3"/><circle cy="10" r="2.3"/><circle cx="9" cy="10" r="2.3"/></g>
+ <rect x="-12" y="19" width="8" height="22" rx="4" fill="#41321c" stroke="#bc8a3b"/>
+ <path d="M-10 25h4m-2-2v4m-2 8h4M5 22h6m-6 7h6m-6 7h6" stroke="#e6ba64" stroke-width="1.65" stroke-linecap="round"/>
+</g>
+<g transform="translate(480,76)" stroke-linejoin="round">
+ <rect x="-58" y="-43" width="116" height="77" rx="6" stroke="url(#gold)" stroke-width="2.3" fill="#201a12"/>
+ <rect x="-53" y="-38" width="106" height="67" rx="3" fill="#0d0c0a" stroke="#644a20"/>
+ <path d="M-8-38H8l-1.5 3h-13Z" fill="#251f16"/>
+ <path d="M-35.699999999999996 -5.5v5" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M-30.599999999999998 -8v10" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M-25.5 -11v16" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M-20.4 -6.5v7" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M-15.299999999999999 -10.5v15" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M-10.2 -15v24" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M-5.1 -10v14" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M0 -23v40" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M5.1 -17.5v29" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M10.2 -10.5v15" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M15.299999999999999 -13v20" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M20.4 -7.5v9" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M25.5 -10v14" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M30.599999999999998 -6.5v7" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M35.699999999999996 -5v4" stroke="#ffcb6e" stroke-width="3.4" stroke-linecap="round"/>
+ <path d="M-71 34H71q-2 8-13 8H-58q-11 0-13-8Z" fill="#513914" stroke="url(#gold)" stroke-width="2"/>
+ <path d="M-12 34H12l-3 3H-9Z" fill="#f2c873"/>
+</g>
+<g transform="translate(805,76)" stroke="url(#gold)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M-5-25v-5a5 5 0 0 1 10 0v5" fill="#15110b"/>
+ <path d="M-30 20q11-7 10-24a20 20 0 0 1 40 0q-1 17 10 24Q0 27-30 20Z" fill="url(#black)"/>
+ <path d="M-7 28a8 8 0 0 0 14 0M-12-5q0-9 7-11" stroke="#ffe09c"/>
+ <path d="M-27-24q-9 8-8 20M27-24q9 8 8 20M-33-32q-13 10-12 29M33-32q13 10 12 29" stroke-width="2.8"/>
+</g>
+</g><g class="compact" fill="#ffe6b4" font-family="Arial,'PingFang SC','Noto Sans CJK SC',sans-serif" font-size="32" text-anchor="middle" font-weight="600">
+<text x="155" y="170">Hold · 按住说话</text>
+<text x="480" y="170">Release · 松手</text>
+<text x="805" y="170">Chime · 提示音</text>
+</g>
+<g class="wide" fill="#ffe6b4" font-family="-apple-system,BlinkMacSystemFont,Arial,'PingFang SC','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="600" text-anchor="middle">
+<text x="155" y="167">Hold to talk · 按住说话</text>
+<text x="480" y="167">Release · 松手执行</text>
+<text x="805" y="167">Chime · 回复提示音</text>
+</g></svg>
