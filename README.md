@@ -1,8 +1,12 @@
 ![Lucian Wong · A golden sound wave meets a candlestick chart / 声波与行情交织](./assets/lucian-wong.png)
 
-I’m a **quant trader** and an **AI enthusiast**. I build tools for everyday tasks and open-source the ones I keep using.
+Curious about the world. Severely allergic to repetition.  
+**Quant trading** pays the bills. I tinker with **AI** for fun.  
+Every so often, I build something useful and open-source it here.
 
-我做**量化交易**，也是个 **AI 狂热者**。平时遇到小麻烦，就动手做个工具。自己用顺手了，就开源给大家。
+对世界充满好奇，对重复劳动严重过敏。  
+靠**量化交易**谋生，靠折腾 **AI** 取乐。  
+偶尔折腾出点有用的东西，开源放在这里。
 
 ## <img src="./assets/build.svg" width="24" height="24" alt=""> Featured · 开源项目
 
