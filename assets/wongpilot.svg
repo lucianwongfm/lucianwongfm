@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="190" viewBox="0 0 960 190" fill="none">
+<title>WongPilot for Android</title>
+<desc>Use your voice to tap 7, 8 and 9 in sequence or draft a line of Chinese text with digits.</desc>
+<style> .compact{display:none} @media(max-width:560px){.wide{display:none}.compact{display:inline}} </style>
+<defs>
+ <linearGradient id="lg2" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#241F19"/><stop offset="1" stop-color="#08090D"/></linearGradient>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="0.96" fill="#cb9345" opacity=".23"/></pattern>
+ <linearGradient id="gold" x2=".5" y2="1"><stop stop-color="#ffdfa0"/><stop offset=".44" stop-color="#d29337"/><stop offset="1" stop-color="#edb957"/></linearGradient>
+ <linearGradient id="black" x1="0" x2="1" y2=".3"><stop stop-color="#43311a"/><stop offset=".18" stop-color="#221d17"/><stop offset="1" stop-color="#100e0a"/></linearGradient>
+ <radialGradient id="shine"><stop stop-color="#b97612" stop-opacity=".22"/><stop offset="1" stop-color="#d6820c" stop-opacity="0"/></radialGradient>
+ <g id="halo"><circle cy="76" r="106" fill="url(#shine)"/><circle cy="76" r="62" stroke="#ba8332" stroke-opacity=".17"/><circle cy="76" r="54" stroke="#d79f45" stroke-opacity=".26" stroke-dasharray="1 4"/></g>
+</defs>
+<rect width="960" height="190" rx="12" fill="#0b0a09"/>
+<rect width="960" height="190" rx="12" fill="url(#dots)"/>
+<rect x=".65" y=".65" width="958.7" height="188.7" rx="11.35" stroke="#6d512b" stroke-opacity=".57"/>
+<g class="drawing"><use xlink:href="#halo" x="155"/><use xlink:href="#halo" x="480"/><use xlink:href="#halo" x="805"/>
+
+<g stroke-linejoin="round" stroke-linecap="round">
+ <path d="M228 76H366M590 76H680" stroke="#896431" stroke-dasharray="3 6"/>
+ <path d="m359 71 7 5-7 5m314-10 7 5-7 5" stroke="#d49a40" stroke-width="2"/>
+ <path d="M268 72v8M277 63v26M286 68v16M295 55v42M304 61v30M313 66v20M322 73v6" stroke="#efb44e" stroke-width="4.4"/>
+ <path d="M615 72v8M622 68v16M629 71v10M636 60v32M643 65v22M650 70v12M657 73v6" stroke="#efb44e" stroke-width="3.8"/>
+</g>
+<g transform="translate(116 37) scale(.78)">
+ <rect width="100" height="100" rx="24" fill="url(#lg2)"/><g transform="translate(50 50) scale(1) translate(-50 -50)"><path d="M20,35 L33,69 Q35,74 37,69 L50,39 L62,69 Q64,74 66,69 L75,47" stroke="#FFBC55" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M64,31 L81,23 Q84,22 83,25 L78,42 Q77,45 75,42 L71,36 L64,34 Q61,33 64,31 Z" fill="#FFF8EC" fill-rule="evenodd"/></g>
+ <rect width="100" height="100" rx="24" stroke="url(#gold)" stroke-width="2.6"/>
+</g>
+<g stroke="url(#gold)" stroke-width="2.1" fill="url(#black)">
+ <rect x="386" y="47" width="56" height="58" rx="15"/>
+ <rect x="452" y="47" width="56" height="58" rx="15"/>
+ <rect x="518" y="47" width="56" height="58" rx="15" fill="url(#gold)" stroke="#ffdfa0"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="34" fill="#ffdfa0">
+ <text x="414" y="88">7</text>
+ <text x="480" y="88">8</text>
+ <text x="546" y="88" fill="#19130a">9</text>
+</g>
+<g stroke-linecap="round" stroke="#ffcb6e" stroke-width="2.6">
+ <path d="M548 34v-8m12 10 4-8m6 14 7-6"/>
+</g>
+<path d="M714 45h182a17 17 0 0 1 17 17v28a17 17 0 0 1-17 17H752l-24 13 4-13h-18a17 17 0 0 1-17-17V62a17 17 0 0 1 17-17Z" fill="url(#black)" stroke="url(#gold)" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="801" y="84" text-anchor="middle" textLength="178" lengthAdjust="spacingAndGlyphs" font-family="Arial,'PingFang SC','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="23" fill="#fff8ec">12345上山打老虎</text>
+<path d="M895 63v26" stroke="#ffbc55" stroke-width="2.2"/>
+</g>
+<g class="compact" fill="#ffe6b4" font-family="Arial,'PingFang SC','Noto Sans CJK SC',sans-serif" font-size="32" text-anchor="middle" font-weight="600">
+ <text x="155" y="170">Speak · 语音</text>
+ <text x="480" y="170">Tap · 连点</text>
+ <text x="805" y="170">Draft · 草稿</text>
+</g>
+<g class="wide" fill="#ffe6b4" font-family="-apple-system,BlinkMacSystemFont,Arial,'PingFang SC','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="600" text-anchor="middle">
+ <text x="155" y="167">Speak · 说出指令</text>
+ <text x="480" y="167">Tap in order · 依次点击</text>
+ <text x="805" y="167">Draft text · 混合输入</text>
+</g>
+</svg>

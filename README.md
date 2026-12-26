@@ -10,6 +10,16 @@ Every so often, I build something useful and open-source it here.
 
 ## <img src="./assets/build.svg" width="24" height="24" alt=""> Featured · 开源项目
 
+**[WongPilot](https://github.com/lucianwongfm/WongPilot)**　`Kotlin` `Android`
+
+I asked my phone to type `12345上山打老虎`. It stopped at `12345`. That nursery rhyme became my test for WongPilot, my fork of Freefall. Now I can ask Skydive to tap through Android apps and type Chinese and numbers together.
+
+我让手机打「12345上山打老虎」，它打完「12345」就停了。后来这句儿歌成了我的测试口令。我在 Freefall 的基础上做了 WongPilot，现在动动嘴就能让 Skydive 在手机主屏连续点击，把中文和数字一起写进输入框。
+
+[![Voice commands, consecutive taps and a draft with Chinese and numbers. 语音指令、连续点击和中文数字混输。](./assets/wongpilot.svg)](https://github.com/lucianwongfm/WongPilot)
+
+[Download APK · 下载](https://github.com/lucianwongfm/WongPilot/releases/tag/v5.5) · [English guide](https://github.com/lucianwongfm/WongPilot/blob/main/android/SETUP.md) · [中文指南](https://github.com/lucianwongfm/WongPilot/blob/main/android/SETUP.zh-CN.md) · [Issues · 反馈](https://github.com/lucianwongfm/WongPilot/issues)
+
 **[HoldToTask for Skydive](https://github.com/lucianwongfm/HoldToTask-for-Skydive)**　`Swift` `macOS`
 
 I gave Skydive on my Mac a Xiaomi remote. Hold to talk, then let go. When HoldToTask detects a completion message, your Mac plays two rising notes.
