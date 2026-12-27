@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="190" viewBox="0 0 960 190" fill="none">
 <title>WongPilot for Android</title>
-<desc>Use your voice to tap 7, 8 and 9 in sequence or draft a line of Chinese text with digits.</desc>
+<desc>Ask Skydive to find the photo of a sailboat at sunset and draft a post with it on your Android phone.</desc>
 <style> .compact{display:none} @media(max-width:560px){.wide{display:none}.compact{display:inline}} </style>
 <defs>
  <linearGradient id="lg2" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#241F19"/><stop offset="1" stop-color="#08090D"/></linearGradient>
@@ -9,6 +9,27 @@
  <linearGradient id="black" x1="0" x2="1" y2=".3"><stop stop-color="#43311a"/><stop offset=".18" stop-color="#221d17"/><stop offset="1" stop-color="#100e0a"/></linearGradient>
  <radialGradient id="shine"><stop stop-color="#b97612" stop-opacity=".22"/><stop offset="1" stop-color="#d6820c" stop-opacity="0"/></radialGradient>
  <g id="halo"><circle cy="76" r="106" fill="url(#shine)"/><circle cy="76" r="62" stroke="#ba8332" stroke-opacity=".17"/><circle cy="76" r="54" stroke="#d79f45" stroke-opacity=".26" stroke-dasharray="1 4"/></g>
+ <linearGradient id="sky" x2="0" y2="1">
+  <stop stop-color="#874338"/><stop offset=".46" stop-color="#ff9f37"/><stop offset=".68" stop-color="#ffde8f"/><stop offset="1" stop-color="#ff9840"/>
+ </linearGradient>
+ <linearGradient id="sea" x2="0" y2="1">
+  <stop stop-color="#9a5026"/><stop offset="1" stop-color="#2a1920"/>
+ </linearGradient>
+ <clipPath id="frame"><rect width="88" height="68" rx="8"/></clipPath>
+ <g id="sunset" clip-path="url(#frame)">
+  <rect width="88" height="68" fill="url(#sky)"/>
+  <circle cx="28" cy="31" r="12" fill="#fff2bb"/>
+  <path d="M0 22h13m-3-4h10m12-6h9" stroke="#fff3c1" stroke-width="1.8" stroke-linecap="round" opacity=".48"/>
+  <path d="M0 30l16 4 8 6h25l22-9 17-3v20H0Z" fill="#ad602b"/>
+  <path d="M0 31l9 2 21 8h31l22-6 5-3v18H0Z" fill="#52272a"/>
+  <rect y="41" width="88" height="27" fill="url(#sea)"/>
+  <path d="M10 43h33m-20 3h11m-18 3h20m-14 4h14m-11 4h5m-10 4h12" stroke="#ffcb71" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M51 54h17m-11 4h15m-26 3h14M4 56h6" stroke="#da8a40" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M45 44h31l-6 6H51Z" fill="#150f12"/>
+  <path d="M62 15v30" stroke="#150f12" stroke-width="2.2"/>
+  <path d="M59 19 45 41h14Z" fill="#fff6db"/>
+  <path d="M65 23q7 7 10 18H65Z" fill="#3c2020"/>
+ </g>
 </defs>
 <rect width="960" height="190" rx="12" fill="#0b0a09"/>
 <rect width="960" height="190" rx="12" fill="url(#dots)"/>
@@ -16,40 +37,50 @@
 <g class="drawing"><use xlink:href="#halo" x="155"/><use xlink:href="#halo" x="480"/><use xlink:href="#halo" x="805"/>
 
 <g stroke-linejoin="round" stroke-linecap="round">
- <path d="M228 76H366M590 76H680" stroke="#896431" stroke-dasharray="3 6"/>
- <path d="m359 71 7 5-7 5m314-10 7 5-7 5" stroke="#d49a40" stroke-width="2"/>
+ <path d="M228 76H356M600 76H690" stroke="#896431" stroke-dasharray="3 6"/>
+ <path d="m349 71 7 5-7 5m327-10 7 5-7 5" stroke="#d49a40" stroke-width="2"/>
  <path d="M268 72v8M277 63v26M286 68v16M295 55v42M304 61v30M313 66v20M322 73v6" stroke="#efb44e" stroke-width="4.4"/>
- <path d="M615 72v8M622 68v16M629 71v10M636 60v32M643 65v22M650 70v12M657 73v6" stroke="#efb44e" stroke-width="3.8"/>
+ <path d="M625 72v8M632 68v16M639 71v10M646 60v32M653 65v22M660 70v12M667 73v6" stroke="#efb44e" stroke-width="3.8"/>
 </g>
 <g transform="translate(116 37) scale(.78)">
  <rect width="100" height="100" rx="24" fill="url(#lg2)"/><g transform="translate(50 50) scale(1) translate(-50 -50)"><path d="M20,35 L33,69 Q35,74 37,69 L50,39 L62,69 Q64,74 66,69 L75,47" stroke="#FFBC55" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M64,31 L81,23 Q84,22 83,25 L78,42 Q77,45 75,42 L71,36 L64,34 Q61,33 64,31 Z" fill="#FFF8EC" fill-rule="evenodd"/></g>
  <rect width="100" height="100" rx="24" stroke="url(#gold)" stroke-width="2.6"/>
 </g>
-<g stroke="url(#gold)" stroke-width="2.1" fill="url(#black)">
- <rect x="386" y="47" width="56" height="58" rx="15"/>
- <rect x="452" y="47" width="56" height="58" rx="15"/>
- <rect x="518" y="47" width="56" height="58" rx="15" fill="url(#gold)" stroke="#ffdfa0"/>
+<g transform="translate(371 49) rotate(-11 44 34)">
+ <rect width="88" height="68" rx="10" fill="#382C20" stroke="#a57942" stroke-width="2"/>
+ <circle cx="20" cy="18" r="7" fill="#d8b585"/>
+ <path d="M4 49 24 25 39 42 57 20 82 58H4Z" fill="#93683a"/>
+ <path d="M5 59 33 39 43 47 65 33 84 55V63H5Z" fill="#1b1814"/>
 </g>
-<g font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="34" fill="#ffdfa0">
- <text x="414" y="88">7</text>
- <text x="480" y="88">8</text>
- <text x="546" y="88" fill="#19130a">9</text>
+<g transform="translate(501 49) rotate(11 44 34)">
+ <rect width="88" height="68" rx="10" fill="#4f3e30" stroke="#a57942" stroke-width="2"/>
+ <path d="M5 60V27h29v8h19V13h11v30h8V31h11V60Z" fill="#161211"/>
+ <path d="M53 20h7m-7 6h7m-7 6h7m-7 6h7m-7 6h7m14-5h5m-5 6h5" stroke="#e5b769" stroke-width="2.6"/>
 </g>
-<g stroke-linecap="round" stroke="#ffcb6e" stroke-width="2.6">
- <path d="M548 34v-8m12 10 4-8m6 14 7-6"/>
+<g transform="translate(431 36) scale(1.11)">
+ <rect x="-6" y="-6" width="100" height="80" rx="13" stroke="url(#gold)" stroke-width="2.5" fill="#100e0a"/>
+ <use xlink:href="#sunset"/>
+ <circle cx="87" cy="3" r="14" fill="#ffbc55" stroke="#17100a" stroke-width="2.5"/>
+ <path d="m80 3 5 5 9-10" stroke="#191208" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<path d="M714 45h182a17 17 0 0 1 17 17v28a17 17 0 0 1-17 17H752l-24 13 4-13h-18a17 17 0 0 1-17-17V62a17 17 0 0 1 17-17Z" fill="url(#black)" stroke="url(#gold)" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="801" y="84" text-anchor="middle" textLength="178" lengthAdjust="spacingAndGlyphs" font-family="Arial,'PingFang SC','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="23" fill="#fff8ec">12345上山打老虎</text>
-<path d="M895 63v26" stroke="#ffbc55" stroke-width="2.2"/>
+<g transform="translate(706 30)">
+ <rect width="198" height="92" rx="16" fill="url(#black)" stroke="url(#gold)" stroke-width="2.2"/>
+ <use xlink:href="#sunset" x="12" y="12"/>
+ <g stroke-linecap="round">
+  <path d="M116 26h65" stroke="#fff1d3" stroke-width="6"/>
+  <path d="M116 46h52m-52 20h31" stroke="#e1bf8e" stroke-width="5.5"/>
+  <path d="M158 57v18" stroke="#ffbc55" stroke-width="2.8"/>
+ </g>
+</g>
 </g>
 <g class="compact" fill="#ffe6b4" font-family="Arial,'PingFang SC','Noto Sans CJK SC',sans-serif" font-size="32" text-anchor="middle" font-weight="600">
- <text x="155" y="170">Speak · 语音</text>
- <text x="480" y="170">Tap · 连点</text>
- <text x="805" y="170">Draft · 草稿</text>
+ <text x="155" y="170">Ask · 说目标</text>
+ <text x="480" y="170">Find · 选照片</text>
+ <text x="805" y="170">Draft · 写配文</text>
 </g>
 <g class="wide" fill="#ffe6b4" font-family="-apple-system,BlinkMacSystemFont,Arial,'PingFang SC','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="600" text-anchor="middle">
- <text x="155" y="167">Speak · 说出指令</text>
- <text x="480" y="167">Tap in order · 依次点击</text>
- <text x="805" y="167">Draft text · 混合输入</text>
+ <text x="155" y="167">Give it a goal · 说出目标</text>
+ <text x="480" y="167">Find the photo · 按线索找图</text>
+ <text x="805" y="167">Draft a post · 配图写文</text>
 </g>
 </svg>

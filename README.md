@@ -12,11 +12,11 @@ Every so often, I build something useful and open-source it here.
 
 **[WongPilot](https://github.com/lucianwongfm/WongPilot)**　`Kotlin` `Android`
 
-I asked my phone to type `12345上山打老虎`. It stopped at `12345`. That nursery rhyme became my test for WongPilot. Now I can ask Skydive to tap through Android apps and type the whole line in one go.
+I brought Skydive to my Android phone. I can say “Find yesterday’s sunset photo, the one with the sailboat, and draft a WeChat Moments post.” Skydive looks at the screen, picks the next step and checks the result as it moves between apps. I also use it to draw lines on stock charts, send WeChat messages and catch up on email.
 
-我让手机打「12345上山打老虎」，它打完「12345」就停了。后来这句儿歌成了我测 WongPilot 的口令。现在我说一句，Skydive 就能在手机主屏上连续点击，也能把中文和数字一口气打完。
+我把 Skydive 搬到了安卓手机上。我可以直接说「找出昨天拍的那张有帆船的日落照，帮我配文发朋友圈」。它自己看画面、挑照片、切换应用，边做边核对。我还拿它看股票、画趋势线、发微信、读邮件。
 
-[![Voice commands, consecutive taps and a draft with Chinese and numbers. 语音指令、连续点击和中文数字混输。](./assets/wongpilot.svg)](https://github.com/lucianwongfm/WongPilot)
+[![WongPilot finds the photo you describe and drafts a WeChat Moments post. 按线索找图，配文写成朋友圈草稿。](./assets/wongpilot.svg)](https://github.com/lucianwongfm/WongPilot)
 
 [Download APK · 下载](https://github.com/lucianwongfm/WongPilot/releases/tag/v5.5) · [English guide](https://github.com/lucianwongfm/WongPilot/blob/main/android/SETUP.md) · [中文指南](https://github.com/lucianwongfm/WongPilot/blob/main/android/SETUP.zh-CN.md) · [Issues · 反馈](https://github.com/lucianwongfm/WongPilot/issues)
 
