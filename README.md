@@ -12,9 +12,9 @@ Every so often, I build something useful and open-source it here.
 
 **[WongPilot](https://github.com/lucianwongfm/WongPilot)**　`Kotlin` `Android`
 
-I asked my phone to type `12345上山打老虎`. It stopped at `12345`. That nursery rhyme became my test for WongPilot, my fork of Freefall. Now I can ask Skydive to tap through Android apps and type Chinese and numbers together.
+I asked my phone to type `12345上山打老虎`. It stopped at `12345`. That nursery rhyme became my test for WongPilot. Now I can ask Skydive to tap through Android apps and type the whole line in one go.
 
-我让手机打「12345上山打老虎」，它打完「12345」就停了。后来这句儿歌成了我的测试口令。我在 Freefall 的基础上做了 WongPilot，现在动动嘴就能让 Skydive 在手机主屏连续点击，把中文和数字一起写进输入框。
+我让手机打「12345上山打老虎」，它打完「12345」就停了。后来这句儿歌成了我测 WongPilot 的口令。现在我说一句，Skydive 就能在手机主屏上连续点击，也能把中文和数字一口气打完。
 
 [![Voice commands, consecutive taps and a draft with Chinese and numbers. 语音指令、连续点击和中文数字混输。](./assets/wongpilot.svg)](https://github.com/lucianwongfm/WongPilot)
 
