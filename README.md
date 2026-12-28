@@ -12,13 +12,13 @@ Every so often, I build something useful and open-source it here.
 
 **[WongPilot](https://github.com/lucianwongfm/WongPilot)**　`Kotlin` `Android`
 
-I brought Skydive to my Android phone. I can say “Find yesterday’s sunset photo, the one with the sailboat, and draft a WeChat Moments post.” Skydive looks at the screen, picks the next step and checks the result as it moves between apps. I also use it to draw lines on stock charts, send WeChat messages and catch up on email. In 5.6, I can choose how Xu Xiaoqiao reads the answer aloud.
+I brought Skydive to my Android phone. I can say “Find yesterday’s sunset photo, the one with the sailboat, and draft a WeChat Moments post.” Skydive looks at the screen, picks the next step and checks the result as it moves between apps. I also use it to draw lines on stock charts, send WeChat messages and catch up on email. I can choose how Xu Xiaoqiao reads the answer aloud. With independent mode in 5.7, I can restart my phone, unlock it and ask for help without starting Shizuku.
 
-我把 Skydive 搬到了安卓手机上。我可以直接说「找出昨天拍的那张有帆船的日落照，帮我配文发朋友圈」。它自己看画面、挑照片、切换应用，边做边核对。我还拿它看股票、画趋势线、发微信、读邮件。5.6 还可以让徐小俏用我喜欢的语气读出回复。
+我把 Skydive 搬到了安卓手机上。我可以直接说「找出昨天拍的那张有帆船的日落照，帮我配文发朋友圈」。它自己看画面、挑照片、切换应用，边做边核对。我还拿它看股票、画趋势线、发微信、读邮件。徐小俏可以用我喜欢的语气读出回复。现在用 5.7 的无障碍独立模式，手机重启解锁后就能继续用，不用再启动 Shizuku。
 
 [![WongPilot finds the photo you describe and drafts a WeChat Moments post. 按线索找图，配文写成朋友圈草稿。](./assets/wongpilot.svg)](https://github.com/lucianwongfm/WongPilot)
 
-[Download 5.6 · 下载](https://github.com/lucianwongfm/WongPilot/releases/tag/v5.6) · [English guide](https://github.com/lucianwongfm/WongPilot/blob/main/android/SETUP.md) · [中文指南](https://github.com/lucianwongfm/WongPilot/blob/main/android/SETUP.zh-CN.md) · [Issues · 反馈](https://github.com/lucianwongfm/WongPilot/issues)
+[Download 5.7 · 下载](https://github.com/lucianwongfm/WongPilot/releases/tag/v5.7) · [English guide](https://github.com/lucianwongfm/WongPilot/blob/main/android/SETUP.md) · [中文指南](https://github.com/lucianwongfm/WongPilot/blob/main/android/SETUP.zh-CN.md) · [Issues · 反馈](https://github.com/lucianwongfm/WongPilot/issues)
 
 **[HoldToTask for Skydive](https://github.com/lucianwongfm/HoldToTask-for-Skydive)**　`Swift` `macOS`
 
